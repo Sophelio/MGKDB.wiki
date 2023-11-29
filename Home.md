@@ -12,7 +12,8 @@ On this page:
 ---
 
 # **Introduction**
-![MGKDB-pipline.png](https://bitbucket.org/repo/6zjr8KE/images/187836177-MGKDB-pipline.png)  
+![187836177-MGKDB-pipline](https://github.com/Sapientai/MGKDB/assets/1851508/9ffb4175-4016-4aa3-8b9e-510bfac01723)
+ 
 
 The MGKDB is a project for developing a database for gyrokinetic simulation data. Currently, MGKDB only supports GENE outputs. The current database is physically located on Cori. You will need two separate credentials (One for accessing Cori and on for accessing the database) for accessing MGKDB.   
 
