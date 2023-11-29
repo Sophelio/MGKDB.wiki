@@ -41,8 +41,8 @@ Any other scripts necessary for running MGKDB are included in this repository.
 
 # **Data Schema**
 
-The database **mgk_fusion** contains mainly two collections: **mgk_fusion.LinearRuns** and **mgk_fusion.NonlinRuns**. For both collections, each document contains five categories as seen in the following tidy tree view.
-![tidyTree.png](https://bitbucket.org/repo/6zjr8KE/images/2063885878-tidyTree.png)  
+The database **mgk_fusion** contains mainly two collections: **mgk_fusion.LinearRuns** and **mgk_fusion.NonlinRuns**. For both collections, each document contains five categories as seen in the following tidy tree view. 
+![2063885878-tidyTree](https://github.com/Sapientai/MGKDB/assets/1851508/73b7d8a8-d892-4783-b9c9-4627f0ba0cc1)
 
   * **_id**. The unique id for each document.  
 
