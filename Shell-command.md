@@ -89,13 +89,13 @@ There are several levels querying your inputs. Important ones are as below.
     * If you type '0', it will remove the existing records and re-upload from the specified target directory.  
     * If you type '1', you will be promoted to the next level for update.     
 
-* Update options.   
-![Screenshot from 2020-04-28 17-09-25.png](https://bitbucket.org/repo/6zjr8KE/images/606568556-Screenshot%20from%202020-04-28%2017-09-25.png)  
+* Update options. 
+![1577772687-Screenshot from 2020-04-28 17-09-08](https://github.com/Sapientai/MGKDB/assets/1851508/0946f8e2-85fa-4c9e-8b23-fce860244db7)
     * If you type '0'. This means it will only add/update common files shared by all runs to the existing record. For example, if there is a file called *Mynotes* in the target folder you would like to upload. You will be asked to enter the full name as well as the key you would like this file to appear in the database. In the previous example, you can type *Mynotes* for both once asked. It is recommended that you do not use spaces in the filename and do not use dot when asked to entering the key.  
     * If you type '1'. This means it will update run-specific files. For example, there are files like *Mynotes_0001, Mynotes_0002, ...* in the folder and you would like to upload some or all of them to the database. You will first type the name *Mynotes* in the when asked to type filenames. After hitting `enter`, it will ask you to specify which run to update. If you only want to upload *Mynotes_0001* and *Mynotes_0002*, you then type `_0001,_0002` when asked. If you want to upload ALL of them, you can just hit `Enter`.  
 
 *  You will also see this question at last  
-![Screenshot from 2020-04-28 17-10-01.png](https://bitbucket.org/repo/6zjr8KE/images/1639652064-Screenshot%20from%202020-04-28%2017-10-01.png)   
+![1639652064-Screenshot from 2020-04-28 17-10-01](https://github.com/Sapientai/MGKDB/assets/1851508/589e3d1a-7087-4fdf-8873-4e21a5bd6806)
 It is recommended you type 'Y', unless unless you are pretty certain that files you want to update does not change those info in **Diagnostics** and **gyrokinetics** from the previous upload. 
 ---
 
