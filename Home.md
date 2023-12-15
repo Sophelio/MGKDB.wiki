@@ -150,4 +150,4 @@ For some more detailed instructions for each interface, please check the topic b
 
 * [View via MongoDB Compass from local](https://github.com/sapientai/MGKDB/wiki/View%20via%20MongoDB%20Compass)
 
-* [Simple python GUI](https://bitbucket.org/dykuang/mgk-dev/wiki/Simple%20Python%20GUI)
+* [Simple python GUI](https://github.com/sapientai/MGKDB/wiki/Simple%20Python%20GUI)
