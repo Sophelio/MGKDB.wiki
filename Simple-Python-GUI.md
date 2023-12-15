@@ -22,21 +22,21 @@ On this page:
 # **Overview**
 There is a simple python-based GUI as an interface with the database. The overview is as below:
   
-![MGKDB.png](https://bitbucket.org/repo/6zjr8KE/images/4189271647-MGKDB.png)  
+![4189271647-MGKDB (1)](https://github.com/Sapientai/MGKDB/assets/1851508/2448984c-7f73-4a2e-b47b-4af2d8e1502f)
 
 # **Login**
 
-![Screenshot from 2020-04-25 11-08-27.png](https://bitbucket.org/repo/6zjr8KE/images/1348677544-Screenshot%20from%202020-04-25%2011-08-27.png)
+![1348677544-Screenshot from 2020-04-25 11-08-27](https://github.com/Sapientai/MGKDB/assets/1851508/b144d778-362b-40ba-bdad-9be991c81c96)
 
 # **Utility selection**  
 
-![Screenshot from 2020-04-25 11-08-45.png](https://bitbucket.org/repo/6zjr8KE/images/387049250-Screenshot%20from%202020-04-25%2011-08-45.png)
+![387049250-Screenshot from 2020-04-25 11-08-45](https://github.com/Sapientai/MGKDB/assets/1851508/12ec9587-1d81-4962-8e06-c078c75c48d3)
 
 ---
 
 # **Upload** 
  
-![upload.png](https://bitbucket.org/repo/6zjr8KE/images/3659108809-upload.png)
+![3659108809-upload](https://github.com/Sapientai/MGKDB/assets/1851508/e3ecca05-f7d3-4545-8b0b-301fc25839db)
 You need to at least fill in three parts:  
  
   * **Target directory**. The folder from which you would like to extract info and upload. The absolute path of it will be stored as `Meta.run_collection_name` in the collection.    
@@ -49,7 +49,7 @@ It is recommended that this box NOT checked unless the user is very confident th
 # **Update** 
 If the target directory already exists in the database. You will be promoted to the update window.  
 
- ![Screenshot from 2020-04-28 12-50-42.png](https://bitbucket.org/repo/6zjr8KE/images/143204501-Screenshot%20from%202020-04-28%2012-50-42.png)  
+![143204501-Screenshot from 2020-04-28 12-50-42](https://github.com/Sapientai/MGKDB/assets/1851508/3122ab16-58c1-4b10-ab95-e9d973455c88)
 
 There are three options for the update:  
 
@@ -62,8 +62,8 @@ There are three options for the update:
 It is recommended that you leave the checkbox on top checked unless you are pretty certain that files you want to update does not change those info in **Diagnostics** and **gyrokinetics** from the previous upload. 
 
 ---
-# **View**  
-![Screenshot from 2020-04-25 11-09-39.png](https://bitbucket.org/repo/6zjr8KE/images/1552508924-Screenshot%20from%202020-04-25%2011-09-39.png)  
+# **View**    
+![1552508924-Screenshot from 2020-04-25 11-09-39](https://github.com/Sapientai/MGKDB/assets/1851508/b759aff3-6a76-4f88-9d2a-31ede8b5858d)
 
 First, you need to select which collection to query from the button on top `linear/nonlinear`. 
 There are two ways to make plots:  
@@ -80,7 +80,7 @@ and click `find` to search in the selected collection for all documents with sim
 ---
 # **Download**  
 
-![Screenshot from 2020-04-28 12-36-55.png](https://bitbucket.org/repo/6zjr8KE/images/686460223-Screenshot%20from%202020-04-28%2012-36-55.png)  
+![686460223-Screenshot from 2020-04-28 12-36-55](https://github.com/Sapientai/MGKDB/assets/1851508/25c56fd7-68d0-4944-81c3-58620ad97de7)
 
 There are three different ways for downloading from the database. Again, you will need to select which collection **linear/nonlinear** by using the switch button.  
 
