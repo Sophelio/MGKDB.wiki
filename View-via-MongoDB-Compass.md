@@ -7,8 +7,8 @@ I used 2222 here, but you can use other port specifications. You will be asked t
 # Connect  
 At the start page, connect by pasting the connection string (replace USER and PASS with yours):  
 `mongodb://USER:PASS@localhost:2222/?authSource=mgk_fusion&readPreference=primary&appname=MongoDB%20Compass&ssl=false`  
-![Screenshot from 2020-04-28 17-29-07.png](https://bitbucket.org/repo/6zjr8KE/images/860136160-Screenshot%20from%202020-04-28%2017-29-07.png)  
+![860136160-Screenshot from 2020-04-28 17-29-07](https://github.com/Sapientai/MGKDB/assets/1851508/562a136d-125d-448a-b90d-302b4c122555)
 If the connection is successful, you can then explore the database by clicking `mgk_fusion` and select the collection listed.  
-![Screenshot from 2020-04-28 17-32-31.png](https://bitbucket.org/repo/6zjr8KE/images/1155242996-Screenshot%20from%202020-04-28%2017-32-31.png)  
+![1155242996-Screenshot from 2020-04-28 17-32-31](https://github.com/Sapientai/MGKDB/assets/1851508/21596628-d81c-4929-b7fc-cbdb0834b834)
 Be CAREFUL if you have READ/WRITE access to the database. Please double check if the changes are really what you intend to do.  
-![Screenshot from 2020-04-25 20-42-52.png](https://bitbucket.org/repo/6zjr8KE/images/2600779293-Screenshot%20from%202020-04-25%2020-42-52.png)
+![2600779293-Screenshot from 2020-04-25 20-42-52](https://github.com/Sapientai/MGKDB/assets/1851508/dc8903a5-b9dd-4d00-90ea-36af0ecc8ff3)
