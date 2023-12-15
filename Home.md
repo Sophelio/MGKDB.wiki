@@ -144,7 +144,7 @@ You can interface with MGKDB through different methods.
 
 For some more detailed instructions for each interface, please check the topic below.  
  
-* [Shell commands](https://bitbucket.org/dykuang/mgk-dev/wiki/Shell%20command) 
+* [Shell commands](https://github.com/Sapientai/MGKDB/wiki/Shell%20command) 
 
 * [Python interactive mode](https://bitbucket.org/dykuang/mgk-dev/wiki/Interactive%20python%20environment)  
 
