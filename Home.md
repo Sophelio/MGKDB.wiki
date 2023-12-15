@@ -148,6 +148,6 @@ For some more detailed instructions for each interface, please check the topic b
 
 * [Python interactive mode](https://github.com/sapientai/MGKDB/wiki/Interactive%20python%20environment)  
 
-* [View via MongoDB Compass from local](https://bitbucket.org/dykuang/mgk-dev/wiki/View%20via%20MongoDB%20Compass)
+* [View via MongoDB Compass from local](https://github.com/sapientai/MGKDB/wiki/View%20via%20MongoDB%20Compass)
 
 * [Simple python GUI](https://bitbucket.org/dykuang/mgk-dev/wiki/Simple%20Python%20GUI)
