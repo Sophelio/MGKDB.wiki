@@ -85,7 +85,7 @@ If the target directory already exists in the database. You will be promoted to 
 There are several levels querying your inputs. Important ones are as below.  
 
 * Reupload or just update  
-![Screenshot from 2020-04-28 17-09-08.png](https://bitbucket.org/repo/6zjr8KE/images/1577772687-Screenshot%20from%202020-04-28%2017-09-08.png)  
+![1577772687-Screenshot from 2020-04-28 17-09-08](https://github.com/Sapientai/MGKDB/assets/1851508/8bb6d8d7-a89b-4328-a145-a8934854540c)
     * If you type '0', it will remove the existing records and re-upload from the specified target directory.  
     * If you type '1', you will be promoted to the next level for update.     
 
