@@ -146,7 +146,7 @@ For some more detailed instructions for each interface, please check the topic b
  
 * [Shell commands](https://github.com/Sapientai/MGKDB/wiki/Shell%20command) 
 
-* [Python interactive mode](https://bitbucket.org/dykuang/mgk-dev/wiki/Interactive%20python%20environment)  
+* [Python interactive mode](https://github.com/sapientai/MGKDB/wiki/Interactive%20python%20environment)  
 
 * [View via MongoDB Compass from local](https://bitbucket.org/dykuang/mgk-dev/wiki/View%20via%20MongoDB%20Compass)
 
