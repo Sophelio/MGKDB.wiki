@@ -5,8 +5,8 @@ Forward the remote tunnel port to a local port : `ssh -i .ssh/nersc -f YOURACCOU
 I used 2222 here, but you can use other port specifications. You will be asked to provide login credentials on cori for this. You may save it as a bash script for future use.  
 
 # Connect  
-At the start page, connect by pasting the connection string (replace USER and PASS with yours):  
-`mongodb://USER:PASS@localhost:2222/?authSource=mgk_fusion&readPreference=primary&appname=MongoDB%20Compass&ssl=false`  
+At the start page, connect by pasting the connection string (add your database username and password appropriately) in the **URL** block:  
+`mongodb://<db_username>:<db_password>@localhost:2222/?authSource=mgk_fusion&readPreference=primary&directConnection=true&ssl=false`
 ![860136160-Screenshot from 2020-04-28 17-29-07](https://github.com/Sapientai/MGKDB/assets/1851508/562a136d-125d-448a-b90d-302b4c122555)
 If the connection is successful, you can then explore the database by clicking `mgk_fusion` and select the collection listed.  
 ![1155242996-Screenshot from 2020-04-28 17-32-31](https://github.com/Sapientai/MGKDB/assets/1851508/21596628-d81c-4929-b7fc-cbdb0834b834)
