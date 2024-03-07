@@ -10,21 +10,22 @@ brew install mongodb-community@7.0
 
 brew --prefix -> /opt/homebrew
 
-## Start Mongodb : 
+## Build local DB
+### Start Mongodb : 
 brew services start mongodb-community@7.0
 
-## Clone repo
+### Clone repo
 git clone git@github.com:Sapientai/MGKDB.git
 
 cd MGKDB
 
-## Copy test data to upload to local location
+### Copy test data to upload to local location
 cp -r data_linear_multi <location_test_data> 
 
 ## Switch to develop branch
-git branch develop_minimal
+git checkout develop_minimal
 
-## Build database locally 
+### Build database locally 
 
 mongosh
 
@@ -37,14 +38,14 @@ db.createUser( { user: "<db_username>", pwd: "<db_password>",  roles: [ "dbOwner
 db.auth("<db_username>", "<db_password>")
 
 
-## Build collections 
+### Build collections 
 
 db.createCollection("LinearRuns")
 db.createCollection("NonlinRuns")
 db.createCollection("fs.chunks")
 db.createCollection("fs.files")
 
-## Running python scripts for upload and download : 
+### Running python scripts for upload and download : 
 
 #### When you run the python script for the first time, it will ask for credentials. 
 Enter in the following format
@@ -55,13 +56,13 @@ Step 2: <credentials_filen.pkl>
 
 From then on, you can use these credentials using -A <credentials_file.pkl>
 
-### Upload data 
+#### Upload data 
 
 python3 mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>
 
 Enter information when prompted
 
-## Download data 
+#### Download data 
 
 python3 mgk_download.py -A <credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <download_location>
 
