@@ -45,9 +45,9 @@ The table below gives a few sample commands to download data
 
 
 #### Upload data 
-
-python3 mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>
-
+The following command can be used to upload data in a folder to the database
+```python3 mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>```
+Please exercise caution when uploading to the Database on NERSC
 Enter information when prompted
 
 ## View data using MongoDB Compass GUI
