@@ -58,7 +58,7 @@ From then on, you can use these credentials using -A <credentials_file.pkl>
 
 #### Upload data 
 
-python3 mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>
+```python3 mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>```
 
 Enter information when prompted
 
