@@ -62,7 +62,7 @@ From then on, you can use these credentials using -A <credentials_file.pkl>
 Enter information when prompted
 
 There is a folder provided in the repo called `data_linear_multi` that can be used to test the upload using 
-```python3 mgk_uploader.py -A <credentials_file.pkl> -T ../mgk-dev/data_linear_multi ```
+```python3 mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>/data_linear_multi ```
 
 #### Download data 
 The table below gives a few sample commands to download data 
