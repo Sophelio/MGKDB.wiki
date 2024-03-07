@@ -45,8 +45,9 @@ db.auth("<db_username>", "<db_password>")
 ### Build collections 
 
 db.createCollection("LinearRuns")
-db.createCollection("NonlinRuns")
-db.createCollection("fs.chunks")
+
+db.createCollection("NonlinRuns") \
+db.createCollection("fs.chunks") \
 db.createCollection("fs.files")
 
 ### Running python scripts for upload and download : 
