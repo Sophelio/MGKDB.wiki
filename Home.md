@@ -132,14 +132,9 @@ The database **mgk_fusion** contains mainly two collections: **mgk_fusion.Linear
 There are two more collections **ex.Lin** and **ex.Nonlin**. They contains information for files possibly uploaded unintentionally by the user. For example, if there are both *parameters* and *parameters_0001* (or files like *nrg_0001* and *nrg_0001.h5*) in the same folder of a linear run. Both of them will be uploaded, but the objectid for the file *parameter* (*nrg_0001.h5*) will be stored in **ex.Lin** and the file *parameter_0001* (*nrg_0001*) will be stored in **LinearRuns** under its associated document. The database administrator will clean these two collections on on a regular basis or relocate certain files to **LinearRuns** or **NonlinRuns** upon user's requests.  
 
 # **Interfacing with MGKDB**
-You can interface with MGKDB through different methods.  
+You can interface with MGKDB in two different ways : 
 
-   |                 | Shell | Python interactive environment | MongoDB Compass | Python GUI |  Web  |
-   |-----------------| ----- | ------------------------------ | --------------- | ---------- | ----- |
-   |Upload           |   Y   | Y                              | N               | Y          |   N   |
-   |General View     |   N   | Y                              | Y               | N          |   Y   |
-   |Document update  |   Y   | Y                              | Y  (limited)    | Y (limited)|   N   |
-   |Plot Diagnostics |   N   | Y                              | N               | Y          |   Y   |
-   |Download         |   Y   | Y                              | Y  (limited)    | Y          |   Y   |
+* Using python scripts on the command line
+* GUI such as MongoDB Compass 
 
 
