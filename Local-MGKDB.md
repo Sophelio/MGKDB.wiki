@@ -68,7 +68,17 @@ Enter information when prompted
 
 #### Download data 
 
+% Sample command to download data corresponding to a specific OID 
+
 python3 mgk_download.py -A <credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <download_location>
+
+### View data using MongoDB Compass
+
+• Download and install [MongoDB Compass](https://www.mongodb.com/products/compass)
+• Now in the MongoDB Compass application, paste the following connection string (add your database username and password appropriately) in the URL block:
+mongodb://{db_username}:{db_password}@localhost:27017/?authSource=mgk_fusion&readPreference=primary&directConnection=true&ssl=false
+• Click connect 
+Once you're logged in, you can click on mgk_fusion on the left side panel to view the database 
 
 ## Clear database 
 
