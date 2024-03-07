@@ -11,18 +11,18 @@ brew install mongodb-community@7.0
 brew --prefix -> /opt/homebrew
 
 ## Build local DB
-### Start Mongodb : 
+% Start Mongoldb
 brew services start mongodb-community@7.0
 
-### Clone repo
+% Clone repo
 git clone git@github.com:Sapientai/MGKDB.git
 
 cd MGKDB
 
-### Copy test data to upload to local location
+% Copy test data to upload to local location
 cp -r data_linear_multi <location_test_data> 
 
-## Switch to develop branch
+% Switch to develop branch
 git checkout develop_minimal
 
 ### Build database locally 
