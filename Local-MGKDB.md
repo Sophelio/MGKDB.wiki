@@ -70,7 +70,12 @@ Enter information when prompted
 | a | b | c |
 | Download a linear run with specific OID | ```python3 mgk_download.py -A <db_credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <local_download_location> ```
  | - |
-
+|Download specific OID from fs.chunks | ```
+python3 mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -S fs_chunks
+ ```| - |
+| Download specific file from fs.files | ```
+python3 mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -F /Users/venkitesh_work/Documents/work/Sapient_AI/Data/repos/bitbkt_mgkdb/mgk-dev/data_linear_multi/parameters_0001
+``` | `-F` argument should be from entry 'filename' |
 
 % Sample command to download data corresponding to a specific OID 
 
