@@ -44,8 +44,7 @@ db.auth("<db_username>", "<db_password>")
 
 ### Build collections 
 
-db.createCollection("LinearRuns")
-
+db.createCollection("LinearRuns") \
 db.createCollection("NonlinRuns") \
 db.createCollection("fs.chunks") \
 db.createCollection("fs.files")
@@ -74,9 +73,9 @@ python3 mgk_download.py -A <credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5
 ## Clear database 
 
 ### Delete collections
-db.fs.chunks.drop()
-db.fs.files.drop()
-db.LinearRuns.drop()
+db.fs.chunks.drop() \
+db.fs.files.drop() \
+db.LinearRuns.drop() \
 db.NonlinearRuns.drop()
 
 ### Delete database locally 
