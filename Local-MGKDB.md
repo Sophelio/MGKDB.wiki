@@ -4,7 +4,9 @@
 Download [MongoDB](https://www.mongodb.com/what-is-mongodb) and install it according to the [documentation](https://docs.mongodb.com/manual/administration/install-community/). 
 ### Instructions on mac using homebrew
 brew tap mongodb/brew
+
 brew install mongodb-community@7.0
+
 brew --prefix -> /opt/homebrew
 
 ## Start Mongodb : 
