@@ -1,4 +1,5 @@
-# Step-by-step instructions to build local MGKDB on laptop
+# Step-by-step instructions to build local MGKDB on local machine 
+Here we provide detailed instructions to build MGKDB on your local machine such as a laptop
 
 ## Install mongodb 
 Download [MongoDB](https://www.mongodb.com/what-is-mongodb) and install it according to the [documentation](https://docs.mongodb.com/manual/administration/install-community/). 
