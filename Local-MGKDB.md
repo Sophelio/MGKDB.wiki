@@ -68,13 +68,13 @@ Enter information when prompted
 | Description | Command | Comment | 
 | -- | -- | --|
 | a | b | c |
-| Download a linear run with specific OID | python3 mgk_download.py -A <db_credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <local_download_location>
+| Download a linear run with specific OID | ```python3 mgk_download.py -A <db_credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <local_download_location> ```
  | - |
 
 
 % Sample command to download data corresponding to a specific OID 
 
-python3 mgk_download.py -A <credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <download_location>
+```python3 mgk_download.py -A <credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <download_location>```
 
 ## View data using MongoDB Compass
 
