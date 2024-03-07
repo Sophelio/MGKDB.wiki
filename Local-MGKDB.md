@@ -68,7 +68,7 @@ Enter information when prompted
 
 python3 mgk_download.py -A <credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <download_location>
 
-### View data using MongoDB Compass
+## View data using MongoDB Compass
 
 * Download and install [MongoDB Compass](https://www.mongodb.com/products/compass)
 
