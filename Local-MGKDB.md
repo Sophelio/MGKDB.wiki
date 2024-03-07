@@ -68,7 +68,7 @@ Enter information when prompted
 | Description | Command | Comment | 
 | -- | -- | --|
 | a | b | c |
-| Download a linear run with specific OID | python3 mgk_download.py -A /Users/venkitesh_work/Documents/work/Sapient_AI/Data/mgkdb_data/db_credentials/ayyarv.pkl -C Linear -OID 65e7768e34c451cff4d5b102 -D /Users/venkitesh_work/Documents/work/Sapient_AI/Data/mgkdb_data/downloaded_db_data/
+| Download a linear run with specific OID | python3 mgk_download.py -A <db_credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <local_download_location>
  | - |
 
 
