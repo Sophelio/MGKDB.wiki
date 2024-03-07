@@ -47,7 +47,7 @@ db.createCollection("fs.files")
 
 ### Running python scripts for upload and download : 
 
-#### When you run the python script for the first time, it will ask for credentials. 
+When you run the python script for the first time, it will ask for credentials. 
 Enter in the following format
 
 Step 1: localhost,27017,mgk_fusion,<db_username>,<db_password>
