@@ -31,15 +31,11 @@ git checkout develop_minimal
 
 ### Build database locally 
 
-mongosh
-
-show dbs
-
-use mgk_fusion
-
-db.createUser( { user: "<db_username>", pwd: "<db_password>",  roles: [ "dbOwner" ] } )
-
-db.auth("<db_username>", "<db_password>")
+* mongosh
+* show dbs
+* use mgk_fusion
+* db.createUser( { user: "<db_username>", pwd: "<db_password>",  roles: [ "dbOwner" ] } )
+* db.auth("<db_username>", "<db_password>")
 
 
 ### Build collections 
