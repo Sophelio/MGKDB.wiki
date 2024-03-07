@@ -142,12 +142,4 @@ You can interface with MGKDB through different methods.
    |Plot Diagnostics |   N   | Y                              | N               | Y          |   Y   |
    |Download         |   Y   | Y                              | Y  (limited)    | Y          |   Y   |
 
-For some more detailed instructions for each interface, please check the topic below.  
- 
-* [Shell commands](https://github.com/Sapientai/MGKDB/wiki/Shell%20command) 
 
-* [Python interactive mode](https://github.com/sapientai/MGKDB/wiki/Interactive%20python%20environment)  
-
-* [View via MongoDB Compass from local](https://github.com/sapientai/MGKDB/wiki/View%20via%20MongoDB%20Compass)
-
-* [Simple python GUI](https://github.com/sapientai/MGKDB/wiki/Simple%20Python%20GUI)
