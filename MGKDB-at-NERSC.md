@@ -37,8 +37,7 @@ The table below gives a few sample commands to download data
 | Description | Command | Comment | 
 | -- | -- | --|
 | a | b | c |
-| Download a linear run with specific OID | ```python3 mgk_download.py -A <db_credentials.pkl> -C Linear -OID 5f34a519bafb0f9d07b05721
- -D <local_download_location> ```| - |
+| Download a linear run with specific OID | ```python3 mgk_download.py -A <db_credentials.pkl> -C Linear -OID 5f34a519bafb0f9d07b05721 -D <local_download_location> ```| - |
 | Download a non-linear run with specific OID | ```python3 mgk_download.py -A <db_credentials.pkl> -C Nonlinear -OID 5ea99df01bbfaec147ee75e3 -D <local_download_location>```| - |
 |Download specific OID from fs.chunks | ```python3 mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -S fs_chunks```| `-OID` argument should be from 'files_id' |
 | Download specific file from fs.files | ```python3 mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -F /Users/venkitesh_work/Documents/work/Sapient_AI/Data/repos/bitbkt_mgkdb/mgk-dev/data_linear_multi/parameters_0001``` | `-F` argument should be from entry 'filename' |
