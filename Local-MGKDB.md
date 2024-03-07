@@ -52,7 +52,7 @@ Enter in the following format
 
 Step 1: localhost,27017,mgk_fusion,<db_username>,<db_password>
 
-Step 2: <credentials_filen.pkl>
+Step 2: <credentials_file.pkl>
 
 From then on, you can use these credentials using -A <credentials_file.pkl>
 
