@@ -64,6 +64,12 @@ Enter information when prompted
 
 #### Download data 
 
+
+| Description | Command | Comment | 
+| -- | -- | --|
+| a | b | c |
+
+
 % Sample command to download data corresponding to a specific OID 
 
 python3 mgk_download.py -A <credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <download_location>
