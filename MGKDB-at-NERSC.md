@@ -14,10 +14,6 @@ Here we provide detailed instructions to interact with MGKDB at NERSC. You will 
 ```cd MGKDB```
 
 
-### Interact directly from the command line 
-
-### Interact with python scripts
-
 ### Running python scripts for upload and download : 
 
 When you run the python script for the first time, it will ask for credentials. 
