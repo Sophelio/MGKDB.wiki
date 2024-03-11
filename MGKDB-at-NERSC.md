@@ -3,10 +3,10 @@ Here we provide detailed instructions to interact with MGKDB at NERSC. You will 
 
 ## Login to NERSC 
 
-% Clone repo
+* Clone repo
 ```git clone git@github.com:Sapientai/MGKDB.git```
 
-% Switch to develop branch
+* Switch to develop branch
 
 ```git checkout develop_minimal```
 
