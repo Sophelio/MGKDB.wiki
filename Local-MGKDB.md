@@ -16,16 +16,6 @@ brew --prefix -> /opt/homebrew
 brew services start mongodb-community@7.0
 
 
-* Clone repo
-
-```git clone git@github.com:Sapientai/MGKDB.git```
-
-* Switch to develop branch
-
-```git checkout develop_combined```
-
-```cd MGKDB```
-
 ### Build database locally 
 
 * mongosh
@@ -45,6 +35,17 @@ db.createCollection("ex.Lin") \
 db.createCollection("ex.Nonlin")
 
 ### Running python scripts for upload and download : 
+
+* Clone repo
+
+```git clone git@github.com:Sapientai/MGKDB.git```
+
+* Switch to develop branch
+
+```git checkout develop_combined```
+
+```cd MGKDB```
+
 
 When you run the python script for the first time, it will ask for credentials. 
 Enter in the following format
