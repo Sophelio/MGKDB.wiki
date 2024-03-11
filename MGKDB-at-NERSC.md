@@ -4,17 +4,16 @@ Here we provide detailed instructions to interact with MGKDB at NERSC. You will 
 ## Login to NERSC 
 
 % Clone repo
-git clone git@github.com:Sapientai/MGKDB.git
-
-cd MGKDB
-
-% Copy test data to upload to local location
-
-cp -r data_linear_multi <location_test_data> 
+```git clone git@github.com:Sapientai/MGKDB.git```
 
 % Switch to develop branch
 
-git checkout develop_minimal
+```git checkout develop_minimal```
+
+```cd MGKDB```
+
+
+
 
 ### Interact directly from the command line 
 
