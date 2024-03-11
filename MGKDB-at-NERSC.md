@@ -2,6 +2,8 @@
 Here we provide detailed instructions to interact with MGKDB at NERSC. You will need access credentials for NERSC and the MongoDB.
 
 ## Login to NERSC 
+* ssh to NERSC using 
+
 
 * Clone repo
 
