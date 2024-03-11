@@ -14,8 +14,6 @@ Here we provide detailed instructions to interact with MGKDB at NERSC. You will 
 ```cd MGKDB```
 
 
-
-
 ### Interact directly from the command line 
 
 ### Interact with python scripts
