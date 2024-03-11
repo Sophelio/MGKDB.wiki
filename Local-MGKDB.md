@@ -43,7 +43,9 @@ git checkout develop_minimal
 db.createCollection("LinearRuns") \
 db.createCollection("NonlinRuns") \
 db.createCollection("fs.chunks") \
-db.createCollection("fs.files")
+db.createCollection("fs.files") \
+db.createCollection("ex.Lin") \
+db.createCollection("ex.Nonlin")
 
 ### Running python scripts for upload and download : 
 
