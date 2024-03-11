@@ -11,7 +11,7 @@ brew install mongodb-community@7.0
 brew --prefix -> /opt/homebrew
 
 ## Build local DB
-% Start Mongoldb
+* Start Mongoldb
 
 brew services start mongodb-community@7.0
 
