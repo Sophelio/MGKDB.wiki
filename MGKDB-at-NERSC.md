@@ -11,7 +11,7 @@ Here we provide detailed instructions to interact with MGKDB at NERSC. You will 
 
 * Switch to develop branch
 
-```git checkout develop_minimal```
+```git checkout develop_combined```
 
 ```cd MGKDB```
 
