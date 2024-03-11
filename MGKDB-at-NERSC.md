@@ -3,7 +3,7 @@ Here we provide detailed instructions to interact with MGKDB at NERSC. You will 
 
 ## Login to NERSC 
 * ssh to NERSC using 
-
+```ssh -l <nersc_username> perlmutter.nersc.gov```
 
 * Clone repo
 
