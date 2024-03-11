@@ -2,8 +2,10 @@
 Here we provide detailed instructions to interact with MGKDB at NERSC. You will need access credentials for NERSC and the MongoDB.
 
 ## Login to NERSC 
-* ssh to NERSC using 
+ssh to NERSC using 
 ```ssh -l <nersc_username> perlmutter.nersc.gov```
+
+### Running python scripts for upload and download : 
 
 * Clone repo
 
@@ -14,9 +16,6 @@ Here we provide detailed instructions to interact with MGKDB at NERSC. You will 
 ```git checkout develop_combined```
 
 ```cd MGKDB```
-
-
-### Running python scripts for upload and download : 
 
 When you run the python script for the first time, it will ask for credentials. 
 Enter in the following format
