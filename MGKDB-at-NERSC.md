@@ -20,7 +20,8 @@ ssh to NERSC using
 When you run the python script for the first time, it will ask for credentials. 
 Enter in the following format
 
-Step 1: localhost,27017,mgk_fusion,<db_username>,<db_password>
+Step 1: 
+mongodb03.nersc.gov,27017,mgk_fusion,<db_username>,<db_password>
 
 Step 2: <credentials_file.pkl>
 
