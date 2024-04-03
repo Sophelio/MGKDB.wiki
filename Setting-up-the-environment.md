@@ -1,6 +1,6 @@
 ## Creating the custom conda environment for mgkdb
 
-conda create -n mgkdb python=3.8 \
+conda create -n mgkdb python=3.8 
 
 conda activate mgkdb
 
