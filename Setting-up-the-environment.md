@@ -11,7 +11,6 @@ pip install matplotlib==3.7.4
 pip install scipy==1.10.1
 pip install h5py==3.9.0
 pip install pymongo==3.9.0
-pip install bson
 ```
 
 OR 
