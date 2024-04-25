@@ -49,11 +49,11 @@ db.createCollection("ex.Nonlin")
 
 #### Upload data 
 Sample command 
-```python3 mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>```
+```python mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>```
 Enter information when prompted
 
 There is a folder provided in the repo called `data_linear_multi` that can be used to test the upload using 
-```python3 mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>/data_linear_multi ```
+```python mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>/data_linear_multi ```
 
 When you run the python script for the first time, it will ask for credentials. 
 Enter in the following format
@@ -70,9 +70,9 @@ The table below gives a few sample commands to download data
 | Description | Command | Comment | 
 | -- | -- | --|
 | a | b | c |
-| Download a linear run with specific OID | ```python3 mgk_download.py -A <db_credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <local_download_location> ```| - |
-|Download specific OID from fs.chunks | ```python3 mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -S fs_chunks```| `-OID` argument should be from 'files_id' |
-| Download specific file from fs.files | ```python3 mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -F /Users/venkitesh_work/Documents/work/Sapient_AI/Data/repos/bitbkt_mgkdb/mgk-dev/data_linear_multi/parameters_0001``` | `-F` argument should be from entry 'filename' |
+| Download a linear run with specific OID | ```python mgk_download.py -A <db_credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <local_download_location> ```| - |
+|Download specific OID from fs.chunks | ```python mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -S fs_chunks```| `-OID` argument should be from 'files_id' |
+| Download specific file from fs.files | ```python mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -F /Users/venkitesh_work/Documents/work/Sapient_AI/Data/repos/bitbkt_mgkdb/mgk-dev/data_linear_multi/parameters_0001``` | `-F` argument should be from entry 'filename' |
 
 ## View data using MongoDB Compass
 
