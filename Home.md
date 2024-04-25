@@ -15,7 +15,7 @@ On this page:
 ![187836177-MGKDB-pipline](https://github.com/Sapientai/MGKDB/assets/1851508/9ffb4175-4016-4aa3-8b9e-510bfac01723)
  
 
-The MGKDB is a project for developing a database for gyrokinetic simulation data. Currently, MGKDB only supports GENE outputs. The current database is physically located on Cori. You will need two separate credentials (One for accessing Cori and on for accessing the database) for accessing MGKDB.   
+The MGKDB is a project for developing a database for gyrokinetic simulation data. Currently, MGKDB only supports GENE outputs. The current database is physically located at NERSC. You will need two separate credentials (One for accessing NERSC and on for accessing the database) for accessing MGKDB.   
 
 ### **What does MGKDB look like?**
 MGKDB is structured using **MongoDB**.  MongoDB is a non-relational, sometimes referred to as NoSQL, database structure.  Relational databases, such as the common MySQL database, contains rigidly structure tables to store data.  Non-relational databases, including MongoDB, use a loose format for data collections, based on JSON formatting, meaning that each document (entry) in a collection can hold a unique structure.  MongoDB identifies each document with a unique object ID, given by "_id".  
