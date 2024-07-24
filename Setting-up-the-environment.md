@@ -2,7 +2,10 @@
 ### New way: Using environment.yml
 
 Build the conda environment with the `environment.yml` file using: 
-```conda env create -f environment.yml```
+
+```
+conda env create -f environment.yml
+```
 
 Implement the instructions given below (and in the file additions.txt) 
 ```
