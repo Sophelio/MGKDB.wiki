@@ -18,13 +18,6 @@ pip install .
 ```
 
 
-
-
-
-
-
-
-
 #### Old way: Using requirements.txt 
 
 conda create -n mgkdb python=3.8 
