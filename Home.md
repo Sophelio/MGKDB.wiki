@@ -30,8 +30,11 @@ matplotlib==3.7.4
 scipy==1.10.1
 h5py==3.9.0
 pymongo==3.9.0
+pyrokinetics
 ```
+We provide an environment.yaml file for build the required condo environment. One can find all the packages listed there.
 Any other scripts necessary for running MGKDB are included in this repository.  
+
 
 ### **Naming conventions in MGKDB**  
 * In MGKDB linear runs are labeled 'linear' and nonlinear runs are labeled 'nonlin'.
