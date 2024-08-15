@@ -41,7 +41,7 @@ The table below gives a few sample commands to download data
 
 #### Upload data 
 The following command can be used to upload data in a folder to the database
-```python3 mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>```
+```python3 mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data> -SIM <simulation_type>```
 Enter information when prompted
 
 Note : Please exercise caution when uploading to the Database on NERSC 
