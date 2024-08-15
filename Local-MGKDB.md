@@ -52,8 +52,8 @@ Sample command
 ```python mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>```
 Enter information when prompted
 
-There is a folder provided in the repo called `data_linear_multi` that can be used to test the upload using 
-```python mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>/data_linear_multi ```
+There is a folder provided in the repo called `test_data` that can be used to test the upload using 
+```python mgk_uploader.py -A <credentials_file.pkl> -T test_data/TGLF/ -SIM TGLF ```
 
 When you run the python script for the first time, it will ask for credentials. 
 Enter in the following format
