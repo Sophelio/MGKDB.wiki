@@ -23,7 +23,7 @@ MGKDB is structured using **MongoDB**.  MongoDB is a non-relational, sometimes r
 MGKDB uses **gridfs**, a MongoDB tool for uploading and storing files.  GridFS stores files in chunks, requiring a unique system for storage.  First, the file is broken into chunks.  A file-identifier document is then created in the collection *fs.files*, containing a unique "_id" and a "filepath" that displays the original filepath.  The chunks of the files are stored as documents in the collection *fs.chunks*.  All documents for chunks of one file receive unique "_id" values, but contain the same "files_id" value that calls back to the unique file-identifier "_id" value.  
 
 ### **What is MGKDB being developed with?**  
-MGKDB is being developed in **Python 3.8** using **PyMongo** packages.  PyMongo is included in Anaconda releases, but if a custom package list was selected, you may need to install PyMongo.  PyMongo is necessary to connect to a MongoDB via Python.  As of yet, no other versions of Python or Anaconda have been tested.  Major packages used in current version includes:
+MGKDB is being developed in **Python 3.9** using **PyMongo** packages.  PyMongo is included in Anaconda releases, but if a custom package list was selected, you may need to install PyMongo.  PyMongo is necessary to connect to a MongoDB via Python.  As of yet, no other versions of Python or Anaconda have been tested.  Major packages used in current version includes:
 ```
 numpy==1.24.3
 matplotlib==3.7.4
