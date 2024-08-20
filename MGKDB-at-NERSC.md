@@ -11,9 +11,9 @@ ssh to NERSC using
 
 ```git clone git@github.com:Sapientai/MGKDB.git```
 
-* Switch to develop branch
+* Switch to main branch
 
-```git checkout develop_combined```
+```git checkout main```
 
 ```cd MGKDB```
 
