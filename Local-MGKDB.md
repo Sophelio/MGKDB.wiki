@@ -41,9 +41,9 @@ db.createCollection("ex.Nonlin")
 
 ```git clone git@github.com:Sapientai/MGKDB.git```
 
-* Switch to develop branch
+* Switch to main branch
 
-```git checkout develop```
+```git checkout main```
 
 ```cd MGKDB```
 
