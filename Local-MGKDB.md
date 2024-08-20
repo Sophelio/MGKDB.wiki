@@ -43,7 +43,7 @@ db.createCollection("ex.Nonlin")
 
 * Switch to develop branch
 
-```git checkout develop_combined```
+```git checkout develop```
 
 ```cd MGKDB```
 
