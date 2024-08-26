@@ -17,8 +17,16 @@ ssh to NERSC using
 
 ```cd MGKDB```
 
+
+#### Upload data 
+The following command can be used to upload data in a folder to the database
+```python3 mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data> -SIM <simulation_type>```
+Enter information when prompted
+
+Note : Please exercise caution when uploading to the Database on NERSC 
+
 #### Running for the first time: 
-Run the upload script as : 
+Run the upload or download script. For example : 
 ``` python mgk_uploader.py -T test_data/TGLF/ -SIM TGLF ```
 
 You will be asked for credentials. Enter in the following format
@@ -41,13 +49,6 @@ The table below gives a few sample commands to download data
 | Download specific file from fs.files | ```python3 mgk_download.py -A <db_credentials.pkl> -OID 5f34a519bafb0f9d07b05721 -F /global/u2/d/dykuang/mgk_test_data/test_local_std/3spec/s_alpha_0002 -D <local_download_location>``` | `-F` argument should be from entry 'filepath' |
 | Download from query | ```python3 mgk_download.py -A <db_credentials.pkl>  -C Linear -D <local_download_location>  -Q '{"gyrokinetics.wavevector.0.eigenmode.0.growth_rate_norm":0.07023831155981808}'``` | |  
 
-
-#### Upload data 
-The following command can be used to upload data in a folder to the database
-```python3 mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data> -SIM <simulation_type>```
-Enter information when prompted
-
-Note : Please exercise caution when uploading to the Database on NERSC 
 ## View data using MongoDB Compass GUI
 
 * On your laptop terminal, forward the ssh tunnel port to a local port : ssh -i .ssh/nersc -f <nersc_username>@perlmutter.nersc.gov -L 2222:mongodb03.nersc.gov:27017 -N . You can use any other port instead of 2222 above. You will be asked to provide login credentials on perlmutter for this.
