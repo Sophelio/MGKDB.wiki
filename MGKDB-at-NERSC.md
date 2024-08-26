@@ -25,7 +25,7 @@ Enter information when prompted
 
 Note : Please exercise caution when uploading to the Database on NERSC 
 
-#### Running for the first time: 
+##### Running for the first time: 
 Run the upload or download script. For example : 
 ``` python mgk_uploader.py -T test_data/TGLF/ -SIM TGLF ```
 
