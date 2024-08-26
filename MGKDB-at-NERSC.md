@@ -17,8 +17,11 @@ ssh to NERSC using
 
 ```cd MGKDB```
 
-When you run the python script for the first time, it will ask for credentials. 
-Enter in the following format
+#### Running for the first time: 
+Run the upload script as : 
+``` python mgk_uploader.py -T test_data/TGLF/ -SIM TGLF ```
+
+You will be asked for credentials. Enter in the following format
 
 Step 1: 
 mongodb03.nersc.gov,27017,mgk_fusion,<db_username>,<db_password>
