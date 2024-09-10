@@ -54,7 +54,8 @@ From then on, you can use these credentials using -A <credentials_file.pkl>
 
 
 #### Upload data 
-Sample command 
+The following command can be used to upload data in a folder to the database 
+ 
 ```python mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>```
 
 Enter information when prompted
@@ -65,7 +66,7 @@ There is a folder provided in the repo called `test_data` that can be used to te
 ```python mgk_uploader.py -A <credentials_file.pkl> -T test_data/TGLF/ -SIM TGLF ```
 
 #### Download data 
-The table below gives a few sample commands to download data 
+You can use the script mgk_download.py to download existing data. The table below gives a few sample commands:
 
 | Description | Command | Comment | 
 | -- | -- | --|
