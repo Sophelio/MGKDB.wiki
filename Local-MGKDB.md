@@ -38,7 +38,7 @@ Start Mongodb
 ```cd MGKDB```
 
 
-##### Running for the first time: 
+#### Running for the first time: 
 The most convenient method is to save your database credentials to a .pkl file. 
 Run the following script to create a credentials file: 
 ```
