@@ -31,9 +31,9 @@ Start Mongodb
 
 ```git clone git@github.com:Sapientai/MGKDB.git```
 
-* Switch to main branch
+* Switch to appropriate branch  (`main` is the stable branch. `develop` is the most up-to-date branch)
 
-```git checkout main```
+```git checkout <branch_name>```
 
 ```cd MGKDB```
 
