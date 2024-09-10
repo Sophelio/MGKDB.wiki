@@ -27,9 +27,9 @@ python support/mgk_save_credentials.py
 You will be asked for credentials. Enter in the following format
 
 Step 1: 
-mongodb03.nersc.gov,27017,mgk_fusion,<db_username>,<db_password>
+`mongodb03.nersc.gov,27017,mgk_fusion,<db_username>,<db_password>`
 
-Step 2: <credentials_file.pkl>
+Step 2: `<credentials_file.pkl>`
 
 From then on, you can use these credentials using -A <credentials_file.pkl>
 
