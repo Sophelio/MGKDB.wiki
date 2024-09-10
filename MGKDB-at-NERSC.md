@@ -17,8 +17,9 @@ ssh to NERSC using
 
 ```cd MGKDB```
 
-##### Running for the first time: 
-Run the following download script to create a credentials file: 
+##### Running for the first time:
+The most convenient method is to save your database credentials to a .pkl file. 
+Run the following script to create a credentials file: 
 ```
 python support/mgk_save_credentials.py 
 ```
