@@ -48,19 +48,12 @@ db.createCollection("ex.Nonlin")
 ```cd MGKDB```
 
 
-#### Upload data 
-Sample command 
-```python mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>```
-
-Enter information when prompted
-
-Note : Please exercise caution when uploading to the Database on NERSC 
-
 ##### Running for the first time: 
-Run the upload or download script. For example : 
-``` python mgk_uploader.py -T test_data/TGLF/ -SIM TGLF ```
-
-You will be asked for credentials. Enter in the following format
+The most convenient method is to save your database credentials to a .pkl file. 
+Run the following script to create a credentials file: 
+```
+python support/mgk_save_credentials.py 
+```
 
 Step 1: 
 localhost,27017,mgk_fusion,<db_username>,<db_password>
@@ -68,6 +61,15 @@ localhost,27017,mgk_fusion,<db_username>,<db_password>
 Step 2: <credentials_file.pkl>
 
 From then on, you can use these credentials using -A <credentials_file.pkl>
+
+
+#### Upload data 
+Sample command 
+```python mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>```
+
+Enter information when prompted
+
+Note : Please exercise caution when uploading to the Database on NERSC 
 
 There is a folder provided in the repo called `test_data` that can be used to test the upload using 
 ```python mgk_uploader.py -A <credentials_file.pkl> -T test_data/TGLF/ -SIM TGLF ```
