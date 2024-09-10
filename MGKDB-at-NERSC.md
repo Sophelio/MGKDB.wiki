@@ -32,7 +32,8 @@ Step 2: <credentials_file.pkl>
 From then on, you can use these credentials using -A <credentials_file.pkl>
 
 #### Download data 
-The table below gives a few sample commands to download data 
+You can use the script `mgk_download.py` to download existing data.
+The table below gives a few sample commands:
 
 | Description | Command | Comment | 
 | -- | -- | --|
