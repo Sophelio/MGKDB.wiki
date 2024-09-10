@@ -25,16 +25,6 @@ Start Mongodb
 * db.createUser( { user: "<db_username>", pwd: "<db_password>",  roles: [ "dbOwner" ] } )
 * db.auth("<db_username>", "<db_password>")
 
-
-### Build collections 
-
-db.createCollection("LinearRuns") \
-db.createCollection("NonlinRuns") \
-db.createCollection("fs.chunks") \
-db.createCollection("fs.files") \
-db.createCollection("ex.Lin") \
-db.createCollection("ex.Nonlin")
-
 ### Running python scripts for upload and download : 
 
 * Clone repo
