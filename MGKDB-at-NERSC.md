@@ -27,9 +27,8 @@ Enter information when prompted
 Note : Please exercise caution when uploading to the Database on NERSC 
 
 ##### Running for the first time: 
-Run the upload or download script. For example : 
-``` python mgk_uploader.py -T test_data/TGLF/ -SIM TGLF ```
-
+Run the following download script to create a credentials file: 
+``` python mgk_download.py -C linear -OID 5f34a519bafb0f9d07b05721 -D <some_local_location> ```
 You will be asked for credentials. Enter in the following format
 
 Step 1: 
@@ -44,11 +43,11 @@ The table below gives a few sample commands to download data
 
 | Description | Command | Comment | 
 | -- | -- | --|
-| Download a linear run with specific OID | ```python3 mgk_download.py -A <db_credentials.pkl> -C Linear -OID 5f34a519bafb0f9d07b05721 -D <local_download_location> ```| - |
-| Download a non-linear run with specific OID | ```python3 mgk_download.py -A <db_credentials.pkl> -C Nonlinear -OID 5ea99df01bbfaec147ee75e3 -D <local_download_location>```| - |
-|Download specific OID from fs.chunks | ```python3 mgk_download.py -A <db_credentials.pkl> -OID 5ea99def1bbfaec147ee75a6  -D <local_download_location> -S fs_chunks```| `-OID` argument should be from 'files_id' |
-| Download specific file from fs.files | ```python3 mgk_download.py -A <db_credentials.pkl> -OID 5f34a519bafb0f9d07b05721 -F /global/u2/d/dykuang/mgk_test_data/test_local_std/3spec/s_alpha_0002 -D <local_download_location>``` | `-F` argument should be from entry 'filepath' |
-| Download from query | ```python3 mgk_download.py -A <db_credentials.pkl>  -C Linear -D <local_download_location>  -Q '{"gyrokinetics.wavevector.0.eigenmode.0.growth_rate_norm":0.07023831155981808}'``` | |  
+| Download a linear run with specific OID | ```python mgk_download.py -A <db_credentials.pkl> -C Linear -OID 5f34a519bafb0f9d07b05721 -D <local_download_location> ```| - |
+| Download a non-linear run with specific OID | ```python mgk_download.py -A <db_credentials.pkl> -C Nonlinear -OID 5ea99df01bbfaec147ee75e3 -D <local_download_location>```| - |
+|Download specific OID from fs.chunks | ```python mgk_download.py -A <db_credentials.pkl> -OID 5ea99def1bbfaec147ee75a6  -D <local_download_location> -S fs_chunks```| `-OID` argument should be from 'files_id' |
+| Download specific file from fs.files | ```python mgk_download.py -A <db_credentials.pkl> -OID 5f34a519bafb0f9d07b05721 -F /global/u2/d/dykuang/mgk_test_data/test_local_std/3spec/s_alpha_0002 -D <local_download_location>``` | `-F` argument should be from entry 'filepath' |
+| Download from query | ```python mgk_download.py -A <db_credentials.pkl>  -C Linear -D <local_download_location>  -Q '{"gyrokinetics.wavevector.0.eigenmode.0.growth_rate_norm":0.07023831155981808}'``` | |  
 
 ## View data using MongoDB Compass GUI
 
