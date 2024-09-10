@@ -7,15 +7,18 @@ ssh to NERSC using
 
 ### Running python scripts for upload and download : 
 
+### Running python scripts for upload and download : 
+
 * Clone repo
 
 ```git clone git@github.com:Sapientai/MGKDB.git```
 
-* Switch to main branch
-
-```git checkout main```
+* Switch to appropriate branch  (`main` is the stable branch. `develop` is the most up-to-date branch)
 
 ```cd MGKDB```
+
+```git checkout <branch_name>```
+
 
 ##### Running for the first time:
 The most convenient method is to save your database credentials to a .pkl file. 
