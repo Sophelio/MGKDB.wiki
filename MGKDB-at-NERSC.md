@@ -7,8 +7,6 @@ ssh to NERSC using
 
 ### Running python scripts for upload and download : 
 
-### Running python scripts for upload and download : 
-
 * Clone repo
 
 ```git clone git@github.com:Sapientai/MGKDB.git```
