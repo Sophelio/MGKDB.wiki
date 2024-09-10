@@ -19,7 +19,9 @@ ssh to NERSC using
 
 ##### Running for the first time: 
 Run the following download script to create a credentials file: 
-``` python mgk_download.py -C linear -OID 5f34a519bafb0f9d07b05721 -D <some_local_location> ```
+```
+python support/mgk_save_credentials.py 
+```
 You will be asked for credentials. Enter in the following format
 
 Step 1: 
