@@ -46,9 +46,9 @@ python support/mgk_save_credentials.py
 ```
 
 Step 1: 
-localhost,27017,mgk_fusion,<db_username>,<db_password>
+`localhost,27017,mgk_fusion,<db_username>,<db_password>`
 
-Step 2: <credentials_file.pkl>
+Step 2: `<credentials_file.pkl>`
 
 From then on, you can use these credentials using -A <credentials_file.pkl>
 
