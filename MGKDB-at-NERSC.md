@@ -11,7 +11,7 @@ ssh to NERSC using
 
 ```git clone git@github.com:Sapientai/MGKDB.git```
 
-* Switch to appropriate branch  (`main` is the stable branch. `develop` is the most up-to-date branch)
+* Switch to appropriate branch  (`main` is the stable branch. `develop` is the most up-to-date)
 
 ```cd MGKDB```
 
