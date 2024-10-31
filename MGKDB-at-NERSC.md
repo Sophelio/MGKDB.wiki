@@ -1,5 +1,11 @@
 # Step-by-step instructions to interact with MGKDB at NERSC 
-Here we provide detailed instructions to interact with MGKDB at NERSC. You will need access credentials for NERSC and the MongoDB.
+Here we provide detailed instructions to interact with MGKDB at NERSC. 
+You will need two sets of access credentials: 
+1. NERSC : Access to the NERSC computing infrastructure. NERSC account request can be placed using the instructions given [here](https://docs.nersc.gov/accounts/).
+2. MGKDB at NERSC: Access to the MGKDB database at NERSC. Please email michoski@oden.utexas.edu to request access.
+
+
+You will need access credentials 
 
 ## Login to NERSC 
 ssh to NERSC using 
