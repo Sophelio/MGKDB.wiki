@@ -33,7 +33,7 @@ Start Mongodb
 
 * Switch to appropriate branch  (`main` is the stable branch. `develop` is the most up-to-date)
 
-```cd MGKDB```
+```cd MGKDB/src/mgkdb```
 
 ```git checkout <branch_name>```
 
