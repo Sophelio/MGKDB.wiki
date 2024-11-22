@@ -78,9 +78,24 @@ You can use the script mgk_download.py to download existing data. The table belo
 |Download specific OID from fs.chunks | ```python src/mgkdb/mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -S fs_chunks```| `-OID` argument should be from 'files_id' |
 | Download specific file from fs.files | ```python src/mgkdb/mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -F <path_name>/parameters_0001``` | `-F` argument should be from entry 'filename' |
 
-### Using mgkdb as a package 
-( work in progress) 
+### Using mgkdb as a package : ( Work in progress) 
 
+* Install the mgkdb package as 
+```
+pip install git+https://github.com/Sapientai/MGKDB.git
+```
+
+* Use template files
+We provide the following template files in the repo: `template_download.py` and `template_upload.py`
+Upload : 
+``` python template_upload.py -A <path_to_credentials>.pkl -T <path_to_test_data> -SIM GENE ```
+
+Download: 
+``` python template_download.py -A <path_to_credentials>.pkl -C linear -OID 672386ed82a5f68b1d9bfb26 -D <download_location> ```
+
+When running these, users will need to provide database credentials interactively or supply credentials saved in a .pkl file with the `-A` argument
+
+Users can create their own python scripts based on these template files.
 
 ## View data using MongoDB Compass
 
