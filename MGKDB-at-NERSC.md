@@ -26,6 +26,17 @@ You can find the instructions to build the conda environment in the wiki [here](
 
 ``` conda activate <conda_env> ```
 
+
+#### Supplying Credentials
+When using these command line scripts, users will need to provide credentials to access the database in one of two ways:  
+* Provide a .pkl file with credentials \
+or  
+* Enter the credentials manually
+Here is a sample string : (server location,port,database name,username,password)
+`mongodb03.nersc.gov,27017,mgk_fusion,<db_username>,<db_password> `
+
+* If you save the credentials file, you can use it subsequently with the `-A` option 
+
 ##### Running for the first time:
 The most convenient method is to save your database credentials to a .pkl file. 
 Run the following script to create a credentials file: 
