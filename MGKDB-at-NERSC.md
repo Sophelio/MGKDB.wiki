@@ -57,7 +57,9 @@ The table below gives a few sample commands:
 
 #### Upload data 
 The following command can be used to upload data in a folder to the database
-```python src/mgkdb/mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data> -SIM <simulation_type>```
+```
+python src/mgkdb/mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data> -SIM <simulation_type>
+```
 
 Enter information when prompted
 
