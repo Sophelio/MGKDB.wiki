@@ -60,7 +60,9 @@ From then on, you can use these credentials using -A <credentials_file.pkl>
 #### Upload data 
 The following command can be used to upload data in a folder to the database 
  
-```python src/mgkdb/mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>```
+```
+python src/mgkdb/mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>
+```
 
 Enter information when prompted
 
