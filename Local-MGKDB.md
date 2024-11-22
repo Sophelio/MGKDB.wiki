@@ -79,8 +79,9 @@ You can use the script mgk_download.py to download existing data. The table belo
 * Download and install [MongoDB Compass](https://www.mongodb.com/products/compass)
 
 * Now in the MongoDB Compass application, paste the following connection string (add your database username and password appropriately) in the URL block:
+```
 mongodb://{db_username}:{db_password}@localhost:27017/?authSource=mgk_fusion&readPreference=primary&directConnection=true&ssl=false
-
+```
 * Click connect 
 * Once you're logged in, you can click on mgk_fusion on the left side panel to view the database 
 
