@@ -61,7 +61,11 @@ Note : Please exercise caution when uploading to the Database on NERSC
 
 ## View data using MongoDB Compass GUI
 
-* On your laptop terminal, forward the ssh tunnel port to a local port : ssh -i .ssh/nersc -f <nersc_username>@perlmutter.nersc.gov -L 2222:mongodb03.nersc.gov:27017 -N . You can use any other port instead of 2222 above. You will be asked to provide login credentials on perlmutter for this.
+* On your laptop terminal, forward the ssh tunnel port to a local port :
+```
+ssh -i .ssh/nersc -f <nersc_username>@perlmutter.nersc.gov -L 2222:mongodb03.nersc.gov:27017 -N 
+```
+You can use any other port instead of 2222 above. You will be asked to provide login credentials on perlmutter for this.
 * Now in the MongoDB Compass application, paste the following connection string (add your database username and password appropriately) in the URL block: 
 
 ```
