@@ -87,10 +87,11 @@ pip install git+https://github.com/Sapientai/MGKDB.git
 
 * Use template files
 We provide the following template files in the repo: `template_download.py` and `template_upload.py`
-Upload : 
+
+#### Upload : 
 ``` python template_upload.py -A <path_to_credentials>.pkl -T <path_to_test_data> -SIM GENE ```
 
-Download: 
+#### Download: 
 ``` python template_download.py -A <path_to_credentials>.pkl -C linear -OID 672386ed82a5f68b1d9bfb26 -D <download_location> ```
 
 When running these, users will need to provide database credentials interactively or supply credentials saved in a .pkl file with the `-A` argument
