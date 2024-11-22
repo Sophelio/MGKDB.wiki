@@ -25,6 +25,10 @@ Start Mongodb
 * db.createUser( { user: "<db_username>", pwd: "<db_password>",  roles: [ "dbOwner" ] } )
 * db.auth("<db_username>", "<db_password>")
 
+## Setting up the environment
+A conveninent method to access the database tools is using conda environments.
+You can find the instructions to build the conda environment in the wiki [here](https://github.com/Sapientai/MGKDB/wiki/Setting-up-the-environment).
+
 ### Running python scripts for upload and download : 
 
 * Clone repo
