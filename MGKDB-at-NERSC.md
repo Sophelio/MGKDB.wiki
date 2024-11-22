@@ -64,6 +64,8 @@ The table below gives a few sample commands:
 | Download specific file from fs.files | ```python src/mgkdb/mgk_download.py -A <db_credentials.pkl> -OID 5f34a519bafb0f9d07b05721 -F /global/u2/d/dykuang/mgk_test_data/test_local_std/3spec/s_alpha_0002 -D <local_download_location>``` | `-F` argument should be from entry 'filepath' |
 | Download from query | ```python src/mgkdb/mgk_download.py -A <db_credentials.pkl>  -C linear -D <local_download_location>  -Q '{"gyrokinetics.wavevector.0.eigenmode.0.growth_rate_norm":0.07023831155981808}'``` | |  
 
+The directory will be created if it does not exist.
+
 #### Upload data 
 The following command can be used to upload data in a folder to the database
 ```
