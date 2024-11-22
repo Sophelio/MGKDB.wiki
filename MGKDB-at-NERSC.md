@@ -11,8 +11,12 @@ You will need access credentials
 ssh to NERSC using 
 ```ssh -l <nersc_username> perlmutter.nersc.gov```
 
-### Running python scripts for upload and download : 
+## Setting up the environment
+A convenient method to access the database tools is using conda environments.
+You can find the instructions to build the conda environment in the wiki [here](https://github.com/Sapientai/MGKDB/wiki/Setting-up-the-environment).
 
+## Running python scripts for upload and download : 
+### Using the cloned repository
 * Clone repo
 
 ```git clone git@github.com:Sapientai/MGKDB.git```
@@ -58,6 +62,27 @@ The following command can be used to upload data in a folder to the database
 Enter information when prompted
 
 Note : Please exercise caution when uploading to the Database on NERSC 
+
+
+### Using mgkdb as a package : ( Work in progress) 
+
+* Install the mgkdb package as 
+```
+pip install git+https://github.com/Sapientai/MGKDB.git
+```
+
+* Use template files
+We provide the following template files in the repo: `template_download.py` and `template_upload.py`
+
+#### Upload : 
+``` python template_upload.py -A <path_to_credentials>.pkl -T <path_to_test_data> -SIM GENE ```
+
+#### Download: 
+``` python template_download.py -A <path_to_credentials>.pkl -C linear -OID 672386ed82a5f68b1d9bfb26 -D <download_location> ```
+
+When running these, users will need to provide database credentials interactively or supply credentials saved in a .pkl file with the `-A` argument
+
+Users can create their own python scripts based on these template files.
 
 ## View data using MongoDB Compass GUI
 
