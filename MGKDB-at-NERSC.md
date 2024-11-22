@@ -24,6 +24,7 @@ You can find the instructions to build the conda environment in the wiki [here](
 
 ```git checkout <branch_name>```
 
+``` conda activate <conda_env> ```
 
 ##### Running for the first time:
 The most convenient method is to save your database credentials to a .pkl file. 
