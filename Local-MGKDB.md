@@ -72,7 +72,7 @@ You can use the script mgk_download.py to download existing data. The table belo
 | -- | -- | --|
 | Download a linear run with specific OID | ```python src/mgkdb/mgk_download.py -A <db_credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <local_download_location> ```| - |
 |Download specific OID from fs.chunks | ```python src/mgkdb/mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -S fs_chunks```| `-OID` argument should be from 'files_id' |
-| Download specific file from fs.files | ```python src/mgkdb/mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -F /Users/venkitesh_work/Documents/work/Sapient_AI/Data/repos/bitbkt_mgkdb/mgk-dev/data_linear_multi/parameters_0001``` | `-F` argument should be from entry 'filename' |
+| Download specific file from fs.files | ```python src/mgkdb/mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -F <path_name>/parameters_0001``` | `-F` argument should be from entry 'filename' |
 
 ## View data using MongoDB Compass
 
