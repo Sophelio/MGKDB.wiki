@@ -42,7 +42,7 @@ Start Mongodb
 The most convenient method is to save your database credentials to a .pkl file. 
 Run the following script to create a credentials file: 
 ```
-python support/mgk_save_credentials.py 
+python src/mgkdb/support/mgk_save_credentials.py 
 ```
 
 Step 1: 
@@ -56,23 +56,23 @@ From then on, you can use these credentials using -A <credentials_file.pkl>
 #### Upload data 
 The following command can be used to upload data in a folder to the database 
  
-```python mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>```
+```python src/mgkdb/mgk_uploader.py -A <credentials_file.pkl> -T <location_test_data>```
 
 Enter information when prompted
 
 Note : Please exercise caution when uploading to the Database on NERSC 
 
 There is a folder provided in the repo called `test_data` that can be used to test the upload using 
-```python mgk_uploader.py -A <credentials_file.pkl> -T test_data/TGLF/ -SIM TGLF ```
+```python src/mgkdb/mgk_uploader.py -A <credentials_file.pkl> -T test_data/TGLF/ -SIM TGLF ```
 
 #### Download data 
 You can use the script mgk_download.py to download existing data. The table below gives a few sample commands:
 
 | Description | Command | Comment | 
 | -- | -- | --|
-| Download a linear run with specific OID | ```python mgk_download.py -A <db_credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <local_download_location> ```| - |
-|Download specific OID from fs.chunks | ```python mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -S fs_chunks```| `-OID` argument should be from 'files_id' |
-| Download specific file from fs.files | ```python mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -F /Users/venkitesh_work/Documents/work/Sapient_AI/Data/repos/bitbkt_mgkdb/mgk-dev/data_linear_multi/parameters_0001``` | `-F` argument should be from entry 'filename' |
+| Download a linear run with specific OID | ```python src/mgkdb/mgk_download.py -A <db_credentials.pkl> -C Linear -OID 65e7768e34c451cff4d5b102 -D <local_download_location> ```| - |
+|Download specific OID from fs.chunks | ```python src/mgkdb/mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -S fs_chunks```| `-OID` argument should be from 'files_id' |
+| Download specific file from fs.files | ```python src/mgkdb/mgk_download.py -A <db_credentials.pkl> -OID 65e7768d34c451cff4d5b0f2 -D <local_download_location> -F /Users/venkitesh_work/Documents/work/Sapient_AI/Data/repos/bitbkt_mgkdb/mgk-dev/data_linear_multi/parameters_0001``` | `-F` argument should be from entry 'filename' |
 
 ## View data using MongoDB Compass
 
