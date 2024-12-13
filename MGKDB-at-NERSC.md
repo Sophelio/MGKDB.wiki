@@ -84,7 +84,8 @@ Note : Please exercise caution when uploading to the Database on NERSC
 pip install git+https://github.com/Sapientai/MGKDB.git
 ```
 
-* Use template files
+* Use template files:
+
 We provide the following template files in the repo: `template_download.py` and `template_upload.py`
 
 #### Upload : 
