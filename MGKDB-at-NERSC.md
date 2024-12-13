@@ -102,7 +102,7 @@ Users can create their own python scripts based on these template files.
 
 * On your laptop terminal, forward the ssh tunnel port to a local port :
 ```
-ssh -i .ssh/nersc -f <nersc_username>@perlmutter.nersc.gov -L 2222:mongodb03.nersc.gov:27017 -N 
+ssh -i ~/.ssh/nersc -f <nersc_username>@perlmutter.nersc.gov -L 2222:mongodb03.nersc.gov:27017 -N 
 ```
 You can use any other port instead of 2222 above. You will be asked to provide login credentials on perlmutter for this.
 * Now in the MongoDB Compass application, paste the following connection string (add your database username and password appropriately) in the URL block: 
