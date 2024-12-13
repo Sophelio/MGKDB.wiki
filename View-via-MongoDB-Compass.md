@@ -1,7 +1,7 @@
 You can check out the database locally via GUI tools such as [MongoDB Compass](https://www.mongodb.com/products/compass).    
 
 # Port forwarding to local #
-Forward the remote tunnel port to a local port : `ssh -i .ssh/nersc -f YOURACCOUNT@saul.nersc.gov -L 2222:mongodb03.nersc.gov:27017 -N`    
+Forward the remote tunnel port to a local port : `ssh -I ~/.ssh/nersc -f YOURACCOUNT@saul.nersc.gov -L 2222:mongodb03.nersc.gov:27017 -N`    
 I used 2222 here, but you can use other port specifications. You will be asked to provide login credentials on cori for this. You may save it as a bash script for future use.  
 
 # Connect  
