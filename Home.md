@@ -32,7 +32,7 @@ h5py==3.9.0
 pymongo==3.9.0
 pyrokinetics
 ```
-We provide an environment.yaml file for build the required condo environment. One can find all the packages listed there.
+We provide an environment.yaml file for build the required conda environment. One can find all the packages listed there.
 Any other scripts necessary for running MGKDB are included in this repository.  
 
 
