@@ -18,10 +18,13 @@ On your local machine, navigate to the MGKDB repository using
 3. ### Save MGKDB NERSC database credentials to a local file
 On your local machine, run the following command and enter your credentials for the NERSC mgkdb database
 
-``` python src/mgkdb/support/mgk_save_credentials.py ```
+```
+python src/mgkdb/support/mgk_save_credentials.py 
+```
+
 At the prompts, enter the following:
-prompt 1 : localhost,2223,<db_name>,<username>,<password>
-prompt 2: <path_to_db_credentials_file.pkl
+prompt 1 : `localhost,2223,<db_name>,<username>,<password>`
+prompt 2: `<path_to_db_credentials_file.pkl`
  
 
 4. ### Upload remotely
