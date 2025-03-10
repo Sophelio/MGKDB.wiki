@@ -7,20 +7,10 @@ Build the conda environment with the `environment.yml` file using:
 conda env create -f environment.yml
 ```
 
-Implement the instructions given below (and in the file additions.txt) 
-```
-conda activate mgkdb
-
-git clone git@github.com:pyro-kinetics/pyrokinetics.git
-cd pyrokinetics
-
-pip install . 
-```
-
 
 #### Old way: Using requirements.txt 
 
-conda create -n mgkdb python=3.8 
+conda create -n mgkdb python=3.12
 
 conda activate mgkdb
 
