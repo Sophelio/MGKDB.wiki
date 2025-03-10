@@ -23,7 +23,9 @@ python src/mgkdb/support/mgk_save_credentials.py
 ```
 
 At the prompts, enter the following:
+
 prompt 1 : ```localhost,2223,<db_name>,<username>,<password>```
+
 prompt 2: ```<path_to_db_credentials_file.pkl```
 
 4. ### Upload remotely
