@@ -27,10 +27,11 @@ prompt 2: <path_to_db_credentials_file.pkl
 4. ### Upload remotely
 Using these database credentials saved locally, users can upload data to the NERSC database. Below is a sample command
 
-``` python src/mgkdb/mgk_uploader.py  -A <path_to_credientials_file.pkl>  -SIM TGLF -T test_data/TGLF/ ```
-
- 
+``` 
+python src/mgkdb/mgk_uploader.py  -A <path_to_credientials_file.pkl>  -SIM TGLF -T test_data/TGLF/ 
+```
 5. ### Download remotely
+
 Similarly, one can also use the database credentials saved locally to download data from the NERSC database 
 ```
 python src/mgkdb/mgk_download.py -A <path_to_db_credentials_file.pkl> -C linear -OID 5f34a53cbafb0f9d07b05741 -D <download_location>
