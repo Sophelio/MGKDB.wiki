@@ -1,7 +1,7 @@
 ## Creating the custom conda environment for mgkdb
 ### New way: Using environment.yml
 
-Build the conda environment with the `environment.yml` file using: 
+Build the conda environment with the `environment.yml` file [here](https://github.com/Sapientai/MGKDB/blob/develop/conda_env/environment.yml) using: 
 
 ```
 conda env create -f environment.yml
