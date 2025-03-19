@@ -7,7 +7,7 @@ Build the conda environment with the `environment.yml` file [here](https://githu
 conda env create -f environment.yml
 ```
 Then install mgkdb as a package 
-`pip install git+https://github.com/Sapientai/MGKDB.git@develop`
+```pip install git+https://github.com/Sapientai/MGKDB.git@develop```
 
 #### Old way: Using requirements.txt 
 
