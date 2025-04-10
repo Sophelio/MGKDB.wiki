@@ -8,10 +8,9 @@ The details for the different runs are given below:
 
 1. GENE: 
 GENE runs typically have multiple runs with different suffixes in the same folder. For
-The necessary files for GENE runs are 'field', 'nrg', 'omega','parameters'
+The necessary files for GENE runs are `field, nrg, omega,parameters`
 2. CGYRO: 
-The necessary files for GENE runs are 'field', 'nrg', 'omega','parameters'
- ['input.cgyro', "out.cgyro.time","out.cgyro.grids","out.cgyro.equilibrium", "bin.cgyro.geo"]
+The necessary files for GENE runs are `input.cgyro, out.cgyro.time,out.cgyro.grids,out.cgyro.equilibrium, bin.cgyro.geo`
 3. TGLF: 
 The necessary files for TGLF runs are `input.tglf, out.tglf.run`   
 
