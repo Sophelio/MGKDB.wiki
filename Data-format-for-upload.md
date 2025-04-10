@@ -22,11 +22,6 @@ The necessary files for TGLF runs are `input.tglf, out.tglf.run`
 4. GX: 
 GX runs are expected to have different runs in separate folders. 
 
-GX_linear 
-    A[Gx_linear/run1] --> B[gx.big.nc]
-    A --> C[gx.in]
-    A --> D[gx.out.nc]
-
 The necessary files for GX runs are `gx.in, gx.out.nc`    
 5. GS2: 
 GS2 runs are expected to have different runs in separate folders. 
