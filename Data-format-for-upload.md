@@ -21,8 +21,8 @@ The necessary files for TGLF runs are `input.tglf, out.tglf.run`
 
 4. GX: 
 GX runs are expected to have different runs in separate folders. 
-
 The necessary files for GX runs are `gx.in, gx.out.nc`    
+
 5. GS2: 
 GS2 runs are expected to have different runs in separate folders. 
 The necessary files for GS2 runs are `gs2.in, gs2.out.nc`    
