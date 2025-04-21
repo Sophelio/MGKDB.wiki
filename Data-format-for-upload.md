@@ -31,6 +31,7 @@ Example test data is provided the repository folder [test_data](https://github.c
 
 ### Expected folder structure 
 The Figure below shows the general structure 
+
 ![cgyro](https://github.com/user-attachments/assets/e7cd13f9-d6a7-433f-9378-cb7885f67043)
 ![gene](https://github.com/user-attachments/assets/f54f3a91-c0c0-42e2-90ae-488546c5faa5)
 ![gs2](https://github.com/user-attachments/assets/c9cd9d2f-d52e-4d0e-a07e-9379a5e8dd75)
