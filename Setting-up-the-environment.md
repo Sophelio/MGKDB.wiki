@@ -4,7 +4,6 @@
 Build the conda environment with the `environment.yml` file [here](https://github.com/Sapientai/MGKDB/blob/develop/conda_env/environment.yml) using: 
 
 ```
-conda config --set channel_priority strict
 conda env create -f environment.yml
 ```
 Then install mgkdb as a package inside the environment
