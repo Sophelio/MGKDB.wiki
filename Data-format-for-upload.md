@@ -32,3 +32,5 @@ Example test data is provided the repository folder [test_data](https://github.c
 We also provide some curation tools to convert data to the required format for MGKDB.
 These scripts are intended as templates and should be used with caution.
 Users are expected to modify these appropriately to modify their datasets.
+
+![mgkdb_folder_structure](https://github.com/user-attachments/assets/aa78ba9c-e2c1-4266-acad-291d7fa5306b)
