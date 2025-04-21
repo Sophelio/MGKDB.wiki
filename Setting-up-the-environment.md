@@ -9,6 +9,9 @@ conda env create -f environment.yml
 Then install mgkdb as a package inside the environment
 ```
 conda activate mgkdb
+##### undo re-install in pip by pyrokinetics
+pip uninstall numpy 
+conda install numpy 
 pip install git+https://github.com/Sapientai/MGKDB.git@develop
 ```
 
