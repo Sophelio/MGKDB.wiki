@@ -31,7 +31,11 @@ Example test data is provided the repository folder [test_data](https://github.c
 
 ### Expected folder structure 
 The Figure below shows the general structure 
-![mgkdb_folder_structure](https://github.com/user-attachments/assets/aa78ba9c-e2c1-4266-acad-291d7fa5306b)
+![cgyro](https://github.com/user-attachments/assets/e7cd13f9-d6a7-433f-9378-cb7885f67043)
+![gene](https://github.com/user-attachments/assets/f54f3a91-c0c0-42e2-90ae-488546c5faa5)
+![gs2](https://github.com/user-attachments/assets/c9cd9d2f-d52e-4d0e-a07e-9379a5e8dd75)
+![gx](https://github.com/user-attachments/assets/3580a20a-5185-46ae-8139-4ffa0c62b4ad)
+![tglf](https://github.com/user-attachments/assets/8305280e-7408-4635-8bbd-e4ca62f8fa19)
 
 ### Data curation tools 
 We also provide some curation tools to convert data to the required format for MGKDB.
