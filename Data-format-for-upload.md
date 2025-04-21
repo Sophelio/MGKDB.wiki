@@ -8,7 +8,7 @@ The details for the different runs are given below:
 
 1. GENE: 
 GENE runs typically have multiple runs with different suffixes in the same folder.
-The necessary files for GENE runs are `field, nrg, omega,parameters`.
+The necessary files for GENE runs are `field, nrg, omega,parameters`. In addition it needs a geometry file specified in parameters.
 For example, for suffix 0001, the filenames should be `field_0001, nrg_0001, omega_0001, parameters_0001`
 
 2. CGYRO: 
@@ -21,7 +21,7 @@ The necessary files for TGLF runs are `input.tglf, out.tglf.run`
 
 4. GX: 
 Different GX runs are expected to be in contained in separate folders. 
-The necessary files for GX runs are `gx.in, gx.out.nc`    
+The necessary files for GX runs are `gx.in, gx.out.nc`. The file `gx.big.nc` is optional.    
 
 5. GS2: 
 Different GS2 runs are expected to be in contained in separate folders. 
