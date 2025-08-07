@@ -41,3 +41,7 @@ Metadata and knowledge tags unique to the run collection. It is divided into fou
 
 ### Publications
 - **doi**: The DOI for each publication.
+
+
+## Sample template file 
+For easier uploading of runs, we provide a sample template file [template_user_input.yaml](https://github.com/Sapientai/MGKDB/blob/develop/template_user_input.yaml).
