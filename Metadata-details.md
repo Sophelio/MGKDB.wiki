@@ -1,0 +1,37 @@
+
+For each dataset uploaded, there exists metadata that provides information about the run.
+Suffixes are defined as runs that share the same metadata. For GENE runs, files corresponding to different suffixes are all in the same parent folder. For all the other code bases, files for each suffix are stored in a separate folder, all contained within a parent folder.
+Below we provide more details about the Metadata fields.
+
+## Metadata
+
+Metadata and knowledge tags unique to the run collection. It is divided into four fields, each with sub-fields, as described below:
+
+### DBtag
+- **user**: Denotes the user who uploaded and/or ran the simulation.
+- **run_collection_name**: The physical location or machine of the GENE output folder that is extracted and uploaded.
+- **run_suffix**: The suffix for the simulation run, e.g., `_0001`, `_1`, etc.
+- **keywords**: Keywords that describe, summarize, or tag the uploaded simulation runs. These are obtained by separating the user's inputs with a comma (`,`). It is suggested that users include the computer host name as a keyword. Additional suggestions for keywords are described in the README file.
+- **linked_objectID**: Links to the ObjectID of a previously stored run. This is useful for linking reduced model runs, such as TGLF with CGYRO runs. The linked ObjectID can be specified in two ways: manually with the flag `-ls` or by specifying the JSON file downloaded for the linked ID with the flag `-lf`.
+- **comments**: Specific comments for the run, which can aid in searching for specific runs.
+- **confidence**: The user's confidence level for the simulation on a scale of 0–10, indicating how carefully the submission was verified.
+- **time_uploaded**: The timestamp for the upload.
+- **last_updated**: The timestamp for the latest update via the update methods.
+- **archive_location**: The location where the original data is archived.
+
+### Scenario_tag
+- **Name of actual or hypothetical experiment**: The name of the experiment the code is simulating, e.g., `diiid`, `ITER`, `SPARC`.
+- **Scenario_runid**: Run ID.
+
+### Code_tag
+- **simulation_type**: The type of simulation code, which must be one of `GENE`, `CGYRO`, `TGLF`, or `GS2`.
+- **IsLinear**: Boolean value indicating whether the run is linear or non-linear.
+- **quasi_linear**: Boolean value indicating whether the run is quasi-linear.
+- **Had1dFluxes**: Boolean value indicating whether 1D fluxes are stored.
+- **git hash**: String storing the git hash.
+- **platform**: The computing system hosting the simulation.
+- **execution date**: Date of execution of the code.
+- **workflow type**: The workflow producing the simulation data, e.g., `smarts`, `portals`, etc.
+
+### Publications
+- **doi**: The DOI for each publication.
