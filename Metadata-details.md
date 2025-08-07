@@ -1,6 +1,8 @@
 
 For each dataset uploaded, there exists metadata that provides information about the run.
+
 Suffixes are defined as runs that share the same metadata. For GENE runs, files corresponding to different suffixes are all in the same parent folder. For all the other code bases, files for each suffix are stored in a separate folder, all contained within a parent folder.
+
 Below we provide more details about the Metadata fields.
 
 ## Metadata
