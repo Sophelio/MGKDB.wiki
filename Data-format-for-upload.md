@@ -30,7 +30,8 @@ The necessary files for GS2 runs are `gs2.in, gs2.out.nc`
 Example test data is provided the repository folder [test_data](https://github.com/Sapientai/MGKDB/tree/develop/test_data).
 
 ### Expected folder structure 
-The Figure below shows the general structure 
+The Figure below shows the general structure.
+(Note that the filenames include the full path from the parent folder)
 
 ![cgyro](https://github.com/user-attachments/assets/e7cd13f9-d6a7-433f-9378-cb7885f67043)
 ![gene](https://github.com/user-attachments/assets/f54f3a91-c0c0-42e2-90ae-488546c5faa5)
