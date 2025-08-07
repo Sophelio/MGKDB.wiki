@@ -14,11 +14,11 @@ Metadata and knowledge tags unique to the run collection. It is divided into fou
 - **run_collection_name**: The physical location or machine of the GENE output folder that is extracted and uploaded.
 - **run_suffix**: The suffix for the simulation run, e.g., `_0001`, `_1`, etc.
 - **keywords**: Keywords that describe, summarize, or tag the uploaded simulation runs. These are obtained by separating the user's inputs with a comma (`,`). It is suggested that users include the computer host name as a keyword. Additional suggestions for keywords are described in the README file.
-- **linked_objectID**: Links to the ObjectID of a previously stored run. This is useful for linking reduced model runs, such as TGLF with CGYRO runs. The linked ObjectID can be specified in two ways: manually with the flag `-ls` or by specifying the JSON file downloaded for the linked ID with the flag `-lf`.
 - **comments**: Specific comments for the run, which can aid in searching for specific runs.
 - **confidence**: The user's confidence level for the simulation on a scale of 0–10, indicating how carefully the submission was verified.
 - **time_uploaded**: The timestamp for the upload.
 - **last_updated**: The timestamp for the latest update via the update methods.
+- **linked_objectID**: A string that links to the ObjectID of a previously stored run. This is useful for linking reduced model runs, such as TGLF with CGYRO runs. The script checks to ensure that it corresponding ObjectID is present in the database and converts it to ObjectID form before saving.
 - **archive_location**: The location where the original data is archived.
 
 ### Scenario_tag
