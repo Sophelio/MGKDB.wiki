@@ -20,6 +20,10 @@ Metadata and knowledge tags unique to the run collection. It is divided into fou
 - **last_updated**: The timestamp for the latest update via the update methods.
 - **linked_objectID**: A string that links to the ObjectID of a previously stored run. This is useful for linking reduced model runs, such as TGLF with CGYRO runs. The script checks to ensure that it corresponding ObjectID is present in the database and converts it to ObjectID form before saving.
 - **archive_location**: The location where the original data is archived.
+- **IsRestart**: Information for runs that have been started from a previous run 
+    - **restart**: True or False
+    - **Timestep**: Time step of original run that was used to start this run
+    - **InitObjectId**: ObjectID of original run
 
 ### Scenario_tag
 - **Name of actual or hypothetical experiment**: The name of the experiment the code is simulating, e.g., `diiid`, `ITER`, `SPARC`.
