@@ -13,7 +13,7 @@ Metadata and knowledge tags unique to the run collection. It is divided into fou
 - **user**: Denotes the user who uploaded and/or ran the simulation.
 - **run_collection_name**: The physical location or machine of the GENE output folder that is extracted and uploaded.
 - **run_suffix**: The suffix for the simulation run, e.g., `_0001`, `_1`, etc.
-- **keywords**: Keywords that describe, summarize, or tag the uploaded simulation runs. These are obtained by separating the user's inputs with a comma (`,`).
+- **keywords**: Any Keywords that can tag the uploaded simulation runs. These are obtained by separating the user's inputs with a comma (`,`).
 - **comments**: Specific comments for the run, which can aid in searching for specific runs.
 - **confidence**: The user's confidence level for the simulation on a scale of 0–10, indicating how carefully the submission was verified.
 - **time_uploaded**: The timestamp for the upload.
