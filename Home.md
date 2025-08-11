@@ -51,7 +51,7 @@ The database **mgk_fusion** contains mainly two collections: **mgk_fusion.Linear
 
   * **Metadata**.  Metadata information. Details are described in the page [Metdata](https://github.com/Sapientai/MGKDB/wiki/Metadata-details)
 
-  * **Files**.  It contains files required to re-run the simulation
+  * **Files**.  It contains files required to reproduce the simulation run.
  
 
   * **gyrokineticsIMAS**.  This category follows the [OMAS/IMAS gyrokinetics schema](https://gafusion.github.io/omas/schema/schema_gyrokinetics.html). This dictionary is generated using the [*pyrokinetics*](https://github.com/pyro-kinetics/pyrokinetics) package.
