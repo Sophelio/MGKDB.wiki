@@ -22,7 +22,7 @@ Metadata and knowledge tags unique to the run collection. It is divided into fou
 | 3          | Simulation explicitly checked for convergence on at least one variable, add comments with details on which variable |
 | 2          | Simulation derived or restarted from more rigorously checked simulation in database |
 | 1          | Simulation checked visually for sufficiency, e.g.:<br>• Fluxes appear to saturate near end of simulation<br>• Perturbed structures not piling up at edge of simulated domains<br>• Flux contributions not dominating from wavenumbers at edge of simulated range |
-| 0-         | Simulation output was generated |
+| 0          | Simulation output was generated |
 
 
 - **time_uploaded**: The timestamp for the upload.
