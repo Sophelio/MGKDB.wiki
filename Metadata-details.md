@@ -16,6 +16,15 @@ Metadata and knowledge tags unique to the run collection. It is divided into fou
 - **keywords**: Any Keywords that can tag the uploaded simulation runs. These are obtained by separating the user's inputs with a comma (`,`).
 - **comments**: Specific comments for the run, which can aid in searching for specific runs.
 - **confidence**:  The user's confidence level for the simulation run based on convergece tests performed, on a scale of 0-3, with rubric given below: ( work in progress). Default value is 0.
+
+| Confidence | Description |
+|------------|-------------|
+| 3          | Simulation explicitly checked for convergence on at least one variable, add comments with details on which variable |
+| 2          | Simulation derived or restarted from more rigorously checked simulation in database |
+| 1          | Simulation checked visually for sufficiency, e.g.:<br>• Fluxes appear to saturate near end of simulation<br>• Perturbed structures not piling up at edge of simulated domains<br>• Flux contributions not dominating from wavenumbers at edge of simulated range |
+| 0-         | Simulation output was generated |
+
+
 - **time_uploaded**: The timestamp for the upload.
 - **last_updated**: The timestamp for the latest update via the update methods.
 - **linked_objectID**: A string that links to the ObjectID of a previously stored run. This is useful for linking reduced model runs, such as TGLF with CGYRO runs. The script checks to ensure that it corresponding ObjectID is present in the database and converts it to ObjectID form before saving.
