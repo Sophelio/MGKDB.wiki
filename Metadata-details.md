@@ -15,7 +15,7 @@ Metadata and knowledge tags unique to the run collection. It is divided into fou
 - **run_suffix**: The suffix for the simulation run, e.g., `_0001`, `_1`, etc.
 - **keywords**: Any Keywords that can tag the uploaded simulation runs. These are obtained by separating the user's inputs with a comma (`,`).
 - **comments**: Specific comments for the run, which can aid in searching for specific runs.
-- **confidence**:  The user's confidence level for the simulation run based on convergece tests performed, on a scale of 0-3, with rubric given below: ( work in progress). Default value is 0.
+- **confidence**:  The user's confidence level for the simulation run based on convergece tests performed, on a scale of 0-3, with rubric given below. Default value is 0.
 
 | Confidence | Description |
 |------------|-------------|
