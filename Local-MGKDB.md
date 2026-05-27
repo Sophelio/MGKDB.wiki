@@ -1,6 +1,43 @@
 # Step-by-step instructions to build MGKDB on local machine 
 Here we provide detailed instructions to build MGKDB on your local machine such as a laptop
 
+
+# Installation via pip:
+The easiest way to install MGKDB is via pip. No conda environment setup is required.
+
+`pip install MGKDB-fusion`
+
+This installs the following command-line tools:
+- `mgk_save_credentials` — save database credentials
+- `mgk_upload` — upload simulation data
+- `mgk_download` — download simulation data
+
+## Prerequisites
+
+Before using the tools, you will need:
+
+- [MongoDB](https://www.mongodb.com/try/download/community) — the database server
+- [mongosh](https://www.mongodb.com/try/download/shell) — the MongoDB shell (Windows: separate install, not bundled with MongoDB)
+- [MongoDB Compass](https://www.mongodb.com/products/compass) — optional GUI (bundled with the MongoDB Windows installer)
+
+## Connecting to a database
+After installing, save your database credentials by running:
+`mgk_save_credentials`
+
+When prompted, enter: `<host>,<port>,<database_name>,<username>,<password>`
+
+For local database setup, refer to the [Local MGKDB Wiki](https://github.com/Sapientai/MGKDB/wiki/Local-MGKDB).
+
+For NERSC database access, refer to the [NERSC Wiki](https://github.com/Sapientai/MGKDB/wiki/MGKDB-at-NERSC).
+
+**Note:** The package is installed as `MGKDB-fusion` but imported in Python as `mgkdb`:
+
+```python
+import mgkdb
+```
+
+# Manual Setup Instructions:
+
 ## Install mongodb 
 Download [MongoDB](https://www.mongodb.com/what-is-mongodb) and install it according to the [documentation](https://docs.mongodb.com/manual/administration/install-community/). 
 ### Instructions on mac using homebrew
