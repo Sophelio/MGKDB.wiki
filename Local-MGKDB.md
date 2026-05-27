@@ -36,7 +36,7 @@ For NERSC database access, refer to the [NERSC Wiki](https://github.com/Sapienta
 import mgkdb
 ```
 
-# Manual Setup Instructions:
+## Manual Setup Instructions:
 
 ## Install mongodb 
 Download [MongoDB](https://www.mongodb.com/what-is-mongodb) and install it according to the [documentation](https://docs.mongodb.com/manual/administration/install-community/). 
