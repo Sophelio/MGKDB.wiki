@@ -10,7 +10,7 @@ ssh to NERSC using
 
 ## Setting up the environment
 A convenient method to access the database tools is using conda environments.
-You can find the instructions to build the conda environment in the wiki [here](https://github.com/Sapientai/MGKDB/wiki/Setting-up-the-environment).
+You can find the instructions to build the conda environment in the wiki [here](https://github.com/Sophelio/MGKDB/wiki/Setting-up-the-environment).
 
 ## Running python scripts for upload and download : 
 ### Using the cloned repository
@@ -81,7 +81,7 @@ Note : Please exercise caution when uploading to the Database on NERSC
 
 * Install the mgkdb package as 
 ```
-pip install git+https://github.com/Sapientai/MGKDB.git
+pip install git+https://github.com/Sophelio/MGKDB.git
 ```
 
 * Use template files:
